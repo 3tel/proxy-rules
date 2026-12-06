@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T20:23:43Z",
+  "generated_at": "2026-12-06T20:23:58Z",
   "counts": {
-    "DIRECT": 109128,
+    "DIRECT": 108436,
     "PROXY": 4138,
-    "REJECT": 199279
+    "REJECT": 199627
   },
   "source_counts": {
-    "AdGuard DNS filter": 199291,
-    "dnsmasq-china-list": 109403,
+    "AdGuard DNS filter": 199639,
+    "dnsmasq-china-list": 108710,
     "gfwlist": 4145,
     "rules/local/direct.txt": 0,
     "rules/local/proxy.txt": 0,
     "rules/local/reject.txt": 0
   },
-  "conflict_count": 282,
+  "conflict_count": 281,
   "conflicts": [
     {
       "kind": "DOMAIN-SUFFIX",
