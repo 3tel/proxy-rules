@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T20:24:22Z",
+  "generated_at": "2026-12-08T20:24:53Z",
   "counts": {
-    "DIRECT": 108436,
+    "DIRECT": 107749,
     "PROXY": 4138,
-    "REJECT": 201072
+    "REJECT": 201458
   },
   "source_counts": {
-    "AdGuard DNS filter": 201084,
-    "dnsmasq-china-list": 108710,
+    "AdGuard DNS filter": 201470,
+    "dnsmasq-china-list": 108026,
     "gfwlist": 4145,
     "rules/local/direct.txt": 0,
     "rules/local/proxy.txt": 0,
     "rules/local/reject.txt": 0
   },
-  "conflict_count": 281,
+  "conflict_count": 284,
   "conflicts": [
     {
       "kind": "DOMAIN-SUFFIX",
@@ -250,14 +250,6 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "as.mr",
-      "keptAction": "PROXY",
-      "keptSource": "gfwlist",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
-      "value": "bilinovel.com",
       "keptAction": "PROXY",
       "keptSource": "gfwlist",
       "discardedAction": "DIRECT",
@@ -810,6 +802,14 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "rumt-sg.com",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "openinstall.io",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
