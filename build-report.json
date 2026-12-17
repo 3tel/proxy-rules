@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-16T20:25:04Z",
+  "generated_at": "2026-12-17T20:24:36Z",
   "counts": {
-    "DIRECT": 107442,
-    "PROXY": 4140,
-    "REJECT": 205845
+    "DIRECT": 107562,
+    "PROXY": 4141,
+    "REJECT": 206230
   },
   "source_counts": {
-    "AdGuard DNS filter": 205857,
-    "dnsmasq-china-list": 107717,
-    "gfwlist": 4147,
+    "AdGuard DNS filter": 206242,
+    "dnsmasq-china-list": 107833,
+    "gfwlist": 4148,
     "rules/local/direct.txt": 0,
     "rules/local/proxy.txt": 0,
     "rules/local/reject.txt": 0
   },
-  "conflict_count": 282,
+  "conflict_count": 278,
   "conflicts": [
     {
       "kind": "DOMAIN-SUFFIX",
@@ -281,14 +281,6 @@
     },
     {
       "kind": "DOMAIN-SUFFIX",
-      "value": "heyuedi.com",
-      "keptAction": "PROXY",
-      "keptSource": "gfwlist",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
       "value": "lovart.ai",
       "keptAction": "PROXY",
       "keptSource": "gfwlist",
@@ -402,6 +394,14 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "54kefu.net",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "zbhuafx.com",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
