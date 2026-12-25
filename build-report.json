@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T20:24:24Z",
+  "generated_at": "2026-12-25T20:24:13Z",
   "counts": {
-    "DIRECT": 107348,
-    "PROXY": 4144,
-    "REJECT": 208432
+    "DIRECT": 107347,
+    "PROXY": 4145,
+    "REJECT": 208013
   },
   "source_counts": {
-    "AdGuard DNS filter": 208444,
+    "AdGuard DNS filter": 208025,
     "dnsmasq-china-list": 107605,
-    "gfwlist": 4151,
+    "gfwlist": 4152,
     "rules/local/direct.txt": 0,
     "rules/local/proxy.txt": 0,
     "rules/local/reject.txt": 0
   },
-  "conflict_count": 264,
+  "conflict_count": 265,
   "conflicts": [
     {
       "kind": "DOMAIN-SUFFIX",
@@ -545,6 +545,30 @@
     },
     {
       "kind": "DOMAIN-SUFFIX",
+      "value": "acobt.tech",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "onegg.site",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "zoly.tech",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
       "value": "yodo1.com",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
@@ -554,14 +578,6 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "yfanads.com",
-      "keptAction": "REJECT",
-      "keptSource": "AdGuard DNS filter",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
-      "value": "zoly.tech",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
@@ -713,14 +729,6 @@
     },
     {
       "kind": "DOMAIN-SUFFIX",
-      "value": "onegg.site",
-      "keptAction": "REJECT",
-      "keptSource": "AdGuard DNS filter",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
       "value": "cpatrk.net",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
@@ -802,14 +810,6 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "rumt-sg.com",
-      "keptAction": "REJECT",
-      "keptSource": "AdGuard DNS filter",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
-      "value": "openinstall.io",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
