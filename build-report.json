@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T20:24:04Z",
+  "generated_at": "2026-12-31T20:24:30Z",
   "counts": {
     "DIRECT": 107347,
     "PROXY": 4185,
-    "REJECT": 212062
+    "REJECT": 212475
   },
   "source_counts": {
-    "AdGuard DNS filter": 212075,
+    "AdGuard DNS filter": 212488,
     "dnsmasq-china-list": 107605,
     "gfwlist": 4193,
     "rules/local/direct.txt": 0,
