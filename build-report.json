@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T20:24:30Z",
+  "generated_at": "2027-01-01T20:24:28Z",
   "counts": {
-    "DIRECT": 107347,
+    "DIRECT": 107378,
     "PROXY": 4185,
-    "REJECT": 212475
+    "REJECT": 212850
   },
   "source_counts": {
-    "AdGuard DNS filter": 212488,
-    "dnsmasq-china-list": 107605,
+    "AdGuard DNS filter": 212863,
+    "dnsmasq-china-list": 107639,
     "gfwlist": 4193,
     "rules/local/direct.txt": 0,
     "rules/local/proxy.txt": 0,
     "rules/local/reject.txt": 0
   },
-  "conflict_count": 265,
+  "conflict_count": 268,
   "conflicts": [
     {
       "kind": "DOMAIN-SUFFIX",
@@ -529,7 +529,23 @@
     },
     {
       "kind": "DOMAIN-SUFFIX",
+      "value": "compass-fit.jp",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
       "value": "sdqoi2d.com",
+      "keptAction": "REJECT",
+      "keptSource": "AdGuard DNS filter",
+      "discardedAction": "DIRECT",
+      "discardedSource": "dnsmasq-china-list"
+    },
+    {
+      "kind": "DOMAIN-SUFFIX",
+      "value": "microad.jp",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
@@ -794,22 +810,6 @@
     {
       "kind": "DOMAIN-SUFFIX",
       "value": "iemiq.com",
-      "keptAction": "REJECT",
-      "keptSource": "AdGuard DNS filter",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
-      "value": "ws.ksmobile.net",
-      "keptAction": "REJECT",
-      "keptSource": "AdGuard DNS filter",
-      "discardedAction": "DIRECT",
-      "discardedSource": "dnsmasq-china-list"
-    },
-    {
-      "kind": "DOMAIN-SUFFIX",
-      "value": "rumt-sg.com",
       "keptAction": "REJECT",
       "keptSource": "AdGuard DNS filter",
       "discardedAction": "DIRECT",
